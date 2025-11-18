@@ -252,7 +252,7 @@ Some ideas for future enhancements:
 
 ## 📧 Contact
 
-Project Link: [https://github.com/yourusername/wisexbet-casino](https://github.com/yourusername/wisexbet-casino)
+Project Link: [https://github.com/yourusername/wisexbet-casino](https://github.com/hakimbouharb/casinoo)
 
 ---
 
